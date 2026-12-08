@@ -447,3 +447,19 @@ details[open] .chevron { rotate: 180deg; }
   .app { padding-top: 5px; padding-bottom: max(5px, env(safe-area-inset-bottom)); }
   .tabbar { min-height: 63px; }
 }
+
+
+.demo-tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 8px;
+  border: 1px solid #aa9885;
+  border-radius: 99px;
+  color: #594433;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.plan-stand { display: block; width: 100%; height: auto; }
+.plan-no-preview { padding: 18px 0; color: var(--muted); }
+.plan-stand[hidden], .plan-no-preview[hidden] { display: none; }

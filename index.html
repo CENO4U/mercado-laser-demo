@@ -28,6 +28,7 @@
       <section class="screen home" id="home" aria-labelledby="title-home">
         <header class="surface masthead home-heading">
           <span class="brand" role="img" aria-label="Mercado Laser"></span>
+          <span class="demo-tag">Demonstração</span>
           <h1 id="title-home" tabindex="-1">Sua oficina digital</h1>
           <p>Da ideia ao arquivo de corte.</p>
         </header>
@@ -36,14 +37,14 @@
             <div class="art art-stand" role="img" aria-label="Suporte de madeira para celular"></div>
             <div class="feature-copy">
               <h2>Criar pela foto</h2>
-              <button class="button dark" type="button" data-open="photo"><svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg>Fotografar</button>
+              <button class="button red" type="button" data-open="photo"><svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg>Fotografar</button>
             </div>
           </article>
           <article class="surface feature">
             <div class="art art-box" role="img" aria-label="Caixa de madeira com encaixes e recortes em estrela"></div>
             <div class="feature-copy">
               <h2>Modelos prontos</h2>
-              <button class="button red" type="button" data-open="templates">Explorar<svg class="icon small" aria-hidden="true"><use href="#next-icon"/></svg></button>
+              <button class="button dark" type="button" data-open="templates">Explorar<svg class="icon small" aria-hidden="true"><use href="#next-icon"/></svg></button>
             </div>
           </article>
           <button class="surface import-button" type="button" data-dialog="import">
@@ -112,8 +113,21 @@
           <section class="step">
             <span class="ruler" aria-hidden="true">01</span>
             <figure class="surface cut-figure">
-              <div class="art art-plan" role="img" aria-label="Amostra da distribuição das peças de uma caixa sobre a chapa"></div>
-              <figcaption>Amostra ilustrativa</figcaption>
+              <div id="plan-box" class="art art-plan" role="img" aria-label="Distribuição ilustrativa das peças de uma caixa sobre a chapa"></div>
+              <svg id="plan-stand" class="plan-stand" viewBox="0 0 360 200" role="img" aria-label="Duas peças ilustrativas de um suporte de celular: placa inclinada e pé de apoio" hidden>
+                <rect x="2" y="2" width="356" height="196" rx="14" fill="#e8d6b9" stroke="#a78861" stroke-width="2"/>
+                <rect x="16" y="16" width="328" height="168" rx="5" fill="none" stroke="#a78861" stroke-dasharray="4 4"/>
+                <g fill="#f8e5bd" stroke="#573d2a" stroke-width="2.5" stroke-linejoin="round">
+                  <path d="M53 36H149Q155 36 155 42V155Q155 161 149 161H53Q47 161 47 155V42Q47 36 53 36Z"/>
+                  <path d="M218 79H304Q309 79 309 84V125Q309 130 304 130H218Q213 130 213 125V84Q213 79 218 79Z"/>
+                </g>
+                <g fill="#e8d6b9" stroke="#573d2a" stroke-width="2">
+                  <rect x="70" y="126" width="62" height="8" rx="1"/>
+                  <rect x="230" y="96" width="62" height="8" rx="1"/>
+                </g>
+              </svg>
+              <p id="plan-no-preview" class="plan-no-preview" hidden>Não há uma prévia para este modelo na demonstração.</p>
+              <figcaption id="plan-caption">Amostra ilustrativa · não usar para corte</figcaption>
             </figure>
           </section>
           <section class="step">

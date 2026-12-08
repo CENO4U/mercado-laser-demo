@@ -199,6 +199,11 @@ function renderPreview() {
 function renderProject() {
   byId("measures-name").textContent = project.name;
   byId("plan-name").textContent = project.name;
+  byId("plan-box").hidden = project.model !== "box";
+  byId("plan-stand").hidden = project.model !== "stand";
+  const hasPlanPreview = project.model === "box" || project.model === "stand";
+  byId("plan-no-preview").hidden = hasPlanPreview;
+  byId("plan-caption").hidden = !hasPlanPreview;
   byId("material").value = project.material;
   byId("material-chip").textContent = project.material;
   byId("quantity").value = project.quantity;
